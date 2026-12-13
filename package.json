@@ -1,0 +1,69 @@
+{
+  "name": "dsh-550c-fullUI",
+  "version": "1.0.0",
+  "description": "550C 控制台：开机片头、UEG 访问授权、五套磷光配色、CRT 层与右栏仪表，合并为一个 DSH 插件，并按当前 DSH 客户端重做设置页。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "lib",
+    "preview/ueg.html",
+    "preview/assets/jsqr.js",
+    "preview/assets/qrcode-gen.js",
+    "preview/assets/ueg-land.js",
+    "preview/assets/ueg-seal-white.png",
+    "preview/assets/ueg-lockup-white.png",
+    "preview/voice",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-550c-fullUI",
+    "550c",
+    "boot-animation",
+    "theme",
+    "skin",
+    "ueg",
+    "开机动画",
+    "皮肤",
+    "主题"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node tools/build-client.mjs",
+    "check": "node --check lib/index.js && node --check lib/client.js"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": "^0.3.0-rc.1"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}

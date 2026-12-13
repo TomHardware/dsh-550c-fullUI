@@ -1,0 +1,8 @@
+# Bundle patch for dsh-550c-fullUI.
+#
+# One row for one plugin: the merged 550C console. It replaces the two rows the
+# former packages inserted (`boot-550c` and `dsh-550c-skin`); install this bundle
+# and remove those two, or both generations will draw the same splash twice.
+- insert:
+    - id: dsh-550c-fullUI
+      name: dsh-550c-fullUI

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "550C console",
+    "description": "Turns the interface into the 550C console: five phosphor palettes, scan lines and vignette, the boot splash, the UEG access intro, and the right-panel instrument board. One plugin merged from dsh-550c-boot and dsh-550c-skin; every option lives on Settings → 550C."
+  }
+}
