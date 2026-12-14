@@ -53,9 +53,6 @@
 要求：DSH `0.3.0-rc.1` 及以上。
 
 1. **插件 → 安装**，选本目录（本地目录会被链接进 profile），或把目录放进 profile 后按 `package.json` 的 bundle 配置加载。
-2. 如果之前装过 `dsh-550c-boot` / `dsh-550c-skin`，先禁用或卸载它们——否则片头会播两遍。
-3. 装完打开 **设置 → 550C**。
-
 ---
 
 ## 使用
@@ -112,4 +109,4 @@ DSH550C_VENDOR_DIR="<profile>/node_modules" node tools/build-client.mjs
 
 ## 许可
 
-MIT。本包由两个 MIT 许可的上游插件合并而来；上游的版权声明与许可全文保留在 [LICENSE](LICENSE) 中，这是 MIT 的保留要求。
+MIT[LICENSE](LICENSE)
